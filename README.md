@@ -126,7 +126,7 @@ Feature-set comparison for LightGBM (test PR-AUC): original features 0.088; with
 ---
 
 ## Repository structure
-
+Figures 10-13 are from the first model run (notebook 02); final results are in notebook 03.
 ```
 sql/olist_sql_pipeline.sql        MySQL pipeline: checks, clean tables, order_features, analysis queries
 notebooks/01_eda_and_stats.ipynb  Load from MySQL, EDA charts, statistical tests
