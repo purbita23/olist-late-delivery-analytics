@@ -1,0 +1,13 @@
+pandas
+numpy
+sqlalchemy
+pymysql
+cryptography
+matplotlib
+seaborn
+scipy
+scikit-learn
+lightgbm
+shap
+joblib
+jupyterlab
