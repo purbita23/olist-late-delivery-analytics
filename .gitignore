@@ -1,0 +1,7 @@
+*.csv
+data/*.pkl
+powerbi_data/
+models/*.joblib
+.ipynb_checkpoints/
+__pycache__/
+.env
